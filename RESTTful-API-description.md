@@ -180,7 +180,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-:pencil2: *Write here your text*
+An example of a client using our API could be an application that is visualizing cryptocurrency trading history. Users could create a profile in this application by using the API, and add cryptocurrencies to their own portfolio for following them. Client could then show information related to value and also miscellaneous information about the currency.
+
+Another example could be an application for following personal finances. The application could combine information from the user’s bank accounts with the value-information from cryptocurrency portfolio, and therefore they could get a total value of their financial situation.
 
 
 
