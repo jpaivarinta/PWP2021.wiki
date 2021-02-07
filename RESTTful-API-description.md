@@ -223,7 +223,12 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: *CoinMarketCap API allows users to access data about cryptocurrency trades. It is using RESTful JSON endpoints. CoinMarketCap provides an API key after a user has registered in API Development Portal. After receiving the key, user can access the API. Coinbase is a client using the API from CoinMarketCap. This client provides availability to buy and sell cryptocurrency.
+Documentation: https://coinmarketcap.com/api/documentation/v1/
+
+Also Coingecko provides REST API, which gives access to endpoints such as different coins, markets, exchanges and events. CoinGecko API can be used to display market data and multi-currency rates, for example. It is a free API, which does not require an API key and it is publicly available. Request limit is 100 calls per minute. Coingecko API is used by DeFi’s such as Curve, Chainlink and Aave, and wallets such as BitGo and MyCrypto.
+documentation: https://www.coingecko.com/api/documentations/v3
+*
 
 
 
