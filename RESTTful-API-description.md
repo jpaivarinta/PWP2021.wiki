@@ -221,9 +221,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 ---
 
-
-
-:pencil2: 
+ 
 CoinMarketCap API allows users to access data about cryptocurrency trades. It is using RESTful JSON endpoints. CoinMarketCap provides an API key after a user has registered in API Development Portal. After receiving the key, user can access the API. Coinbase is a client using the API from CoinMarketCap. This client provides availability to buy and sell cryptocurrency.
 Documentation: https://coinmarketcap.com/api/documentation/v1/
 
@@ -236,8 +234,8 @@ documentation: https://www.coingecko.com/api/documentations/v3
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Sami Varanka|| 
+||Jonne Taipale|| 
+||Joona Päivärinta|| 
 |||| 
 |||| 
