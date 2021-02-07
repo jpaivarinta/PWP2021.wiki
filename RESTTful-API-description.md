@@ -237,5 +237,5 @@ documentation: https://www.coingecko.com/api/documentations/v3
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 ||Sami Varanka|| 
-||Jonne Taipale|| 
+|API description writing, designing|Jonne Taipale|4h| 
 |API description writing, designing|Joona Päivärinta|4h| 
