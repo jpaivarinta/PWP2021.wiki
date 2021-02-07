@@ -91,7 +91,8 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: Nowadays, there are many different cryptocurrencies available. People can invest their hard-earned money in various cryptocurrencies. One of the interesting things about crypto investments is that their value can change rapidly. Therefore people may need to check many times the current value of their currencies. This web API offers functionalities for getting information about cryptocurrencies. The possible information includes current and past price, daily growth, and miscellaneous information, such as launch date and blockchain length. The clients using this API can implement cryptocurrency portfolio tracking applications.  
+
 
 ## Main concepts and relations
 ---
@@ -139,8 +140,9 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: This API enables easy following of the value of various cryptocurrencies. Users can create a description of their cryptocurrency portfolio and store information about how much they have currencies into it. A single user has a portfolio. The portfolio can have 0-X different cryptocurrencies added to it, and the amount of added coins need to be over zero. If the amount of a currency is zero, then it is not in the portfolio. Each cryptocurrency has certain information specified to it. The information includes value-information such as current value and daily growth. In addition, some miscellaneous information like the date launched and the length of the blockchain is specified. This data is acquired from an external API.
 
+![graph](img/relations.png)
 
 
 ## API uses
@@ -236,6 +238,6 @@ documentation: https://www.coingecko.com/api/documentations/v3
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Sami Varanka|| 
+|API description writing, designing|Sami Varanka|4.30h| 
 |API description writing, designing|Jonne Taipale|4h| 
 |API description writing, designing|Joona Päivärinta|4h| 
