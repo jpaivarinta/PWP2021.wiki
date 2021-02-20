@@ -118,11 +118,11 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-UserAccount is a model which represents a single user. Users have an id, name and password, and they also have one portfolio including data about their owned or followed cryptocurrencies. 
+**UserAccount** is a model which represents a single user. Users have an id, name and password, and they also have one portfolio including data about their owned or followed cryptocurrencies. 
 ![image](https://user-images.githubusercontent.com/22539258/108591626-60a7ae80-7372-11eb-9c83-005296e231e2.png)
 
-Portfolio contains the data about cryptocurrencies that the user is holding. Portfolio can include multiple different currencies, and it will have the information about the total value of crypto ownership. 
-//Image here
+**Portfolio** contains the data about cryptocurrencies that the user is holding. Portfolio can include multiple different currencies, and it will have the information about the total value of crypto ownership. 
+![image](https://user-images.githubusercontent.com/22539258/108591697-b2503900-7372-11eb-8420-3b3eb7028ebb.png)
 
 
 
