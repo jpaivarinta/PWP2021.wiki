@@ -120,8 +120,7 @@ Our database consists of four different models: UserAccount, Portfolio, CryptoCu
 **crypto_portfolio**
 
 The database architecture is structured as follows:
-![image](https://user-images.githubusercontent.com/22539258/108619135-9066bd00-742b-11eb-8a6a-6a8c6d3799b9.png)
-
+![graph](img/er2.png)
 
 
 ## Database implementation
@@ -257,7 +256,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|database testing|Sami Varanka|16.30h| 
 |||| 
 |||| 
 |||| 
