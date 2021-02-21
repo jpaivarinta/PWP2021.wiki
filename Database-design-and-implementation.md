@@ -264,6 +264,6 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |:------: |:----------:|:----------------:|
 |database testing|Sami Varanka|16.30h| 
 |Report writing, Database|Jonne Taipale|10.0h| 
-|||| 
+|design, impelementation & testing|Joona Päivärinta|12h| 
 |||| 
 |||| 
