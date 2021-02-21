@@ -126,6 +126,13 @@ Our database consists of four different models: UserAccount, Portfolio, CryptoCu
 **Portfolio** contains the data about cryptocurrencies that the user is holding. Portfolio can include multiple different currencies, and it will have the information about the total value of crypto ownership.
 ![image](https://user-images.githubusercontent.com/22539258/108591697-b2503900-7372-11eb-8420-3b3eb7028ebb.png)
 
+**CryptoCurrency**
+
+**crypto_portfolio**
+
+The database architecture is structured as follows:
+![image](https://user-images.githubusercontent.com/22539258/108618987-ce171600-742a-11eb-860d-63db025c90a6.png)
+
 
 
 ## Database implementation
