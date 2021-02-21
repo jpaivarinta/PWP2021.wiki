@@ -110,14 +110,16 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 Our database consists of four different models: UserAccount, Portfolio, CryptoCurrency and crypto_portfolio.
 
 **UserAccount** is a model which represents a single user. Users have an id, name and password, and they also have one portfolio including data about their owned or followed cryptocurrencies.
-![image](https://user-images.githubusercontent.com/22539258/108591626-60a7ae80-7372-11eb-9c83-005296e231e2.png)
+![image](https://user-images.githubusercontent.com/22539259/108626763-83ad8d80-745a-11eb-9dcb-62da7f2ad208.png)
 
 **Portfolio** contains the data about cryptocurrencies that the user is holding. Portfolio can include multiple different currencies, and it will have the information about the total value of crypto ownership.
-![image](https://user-images.githubusercontent.com/22539258/108591697-b2503900-7372-11eb-8420-3b3eb7028ebb.png)
+![image](https://user-images.githubusercontent.com/22539259/108626764-84462400-745a-11eb-994c-2086929e851f.png)
 
-**CryptoCurrency**
+**CryptoCurrency** CryptoCurrency presents the data about a known currency, such as name, abbreviation and a value in a certain timestamp.
+![image](https://user-images.githubusercontent.com/22539259/108626768-84deba80-745a-11eb-9ecf-94136e1b106c.png)
 
-**crypto_portfolio**
+**crypto_portfolio** crypto_portfolio presents the relation between a portfolio and a crypto currency. It stores the currency, the amount of it and the portfolio where it is located.
+![image](https://user-images.githubusercontent.com/22539259/108626766-84462400-745a-11eb-94f3-0d14306b8359.png)
 
 The database architecture is structured as follows:
 ![graph](img/er2.png)
