@@ -263,7 +263,7 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |database testing|Sami Varanka|16.30h| 
-|||| 
+|Report writing, Database|Jonne Taipale|10.0h| 
 |||| 
 |||| 
 |||| 
