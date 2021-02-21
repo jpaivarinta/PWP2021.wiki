@@ -107,17 +107,6 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 ---
 
-:pencil2: *The table can have the following structure*
-
-|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
-|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
-
-:pencil2: *Do not forget to include a diagram presenting the relations*
-
 Our database consists of four different models: UserAccount, Portfolio, CryptoCurrency and crypto_portfolio.
 
 **UserAccount** is a model which represents a single user. Users have an id, name and password, and they also have one portfolio including data about their owned or followed cryptocurrencies.
