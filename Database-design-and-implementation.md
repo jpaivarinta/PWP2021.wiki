@@ -116,6 +116,7 @@ Our database consists of four different models: UserAccount, Portfolio, CryptoCu
 ![image](https://user-images.githubusercontent.com/22539259/108626764-84462400-745a-11eb-994c-2086929e851f.png)
 
 **CryptoCurrency** CryptoCurrency presents the data about a known currency, such as name, abbreviation and a value in a certain timestamp.
+
 ![image](https://user-images.githubusercontent.com/22539259/108626768-84deba80-745a-11eb-9ecf-94136e1b106c.png)
 
 **crypto_portfolio** crypto_portfolio presents the relation between a portfolio and a crypto currency. It stores the currency, the amount of it and the portfolio where it is located.
