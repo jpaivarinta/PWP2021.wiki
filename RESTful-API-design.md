@@ -164,15 +164,17 @@ You can get a maximum of 0.75 points after completing this section.
 
 ___
 
-:pencil2: *This table might serve you as a guide*
+How the resources are exposed to the uniform interface in CryptoMonitoring API:
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|:------: |:------:|:-----:|:-------:|:------:|:-------:|
+|UserAccounts|Get a list of all accounts|-|-|Add a new account to accounts list|-| 
+|Account|Get a specific user account|Edit account information|-|-|Delete account|  
+|Portfolio|Get portfolio of a specific user|-|-|Add a collection of currencies to portfolio|Delete account’s portfolio|  
+|PortfolioCurrencies|Get a list of currencies in a specific portfolio|-|-|Add a currency to collection|-| 
+|PortfolioCurrency|Get a specific currency in a portfolio’s currency collection|Edit currency information (e.g. value, amount)|-|-|Delete currency from portfolio|  
+|CryptoCurrencies|Get a collection of currencies|-|-|-|-|  
+|CryptoCurrency|Get a specific currency|-|-|-|-|
 
 
 
@@ -247,7 +249,7 @@ You can get a maximum of 13.75 points in this section:
 
 
 
-:pencil2: <strong>Include here the link to the hypermedia API documentation </strong>
+Link to API documentation in Apiary: https://cryptomonitoringapi.docs.apiary.io/#
 
 
 
