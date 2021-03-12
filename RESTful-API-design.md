@@ -113,7 +113,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-Resources of the CryptoMonitoring API:
+#### Resources of the CryptoMonitoring API:
 
 |  Resource name       | Resource url | Resource description |
 |:------------------- |:------------|:--------------------|
