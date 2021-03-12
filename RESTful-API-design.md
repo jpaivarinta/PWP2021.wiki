@@ -113,12 +113,17 @@ You can get a maximum of 2.5 points after completing this section.
 
 ---
 
-:pencil2: *This table might serve you as a guide*
+Resources of the CryptoMonitoring API:
 
 |  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|:------------------- |:------------|:--------------------|
+|UserAccounts|accounts|Get all existing user accounts|
+|Account|/accounts/{account}/|Get a specific user account|
+|Portfolio|/accounts/{account}/portfolio/|Get user account’s portfolio|
+|PortfolioCurrencies|/accounts/{account}/portfolio/currencies/|Get cryptocurrencies from specific portfolio|
+|PortfolioCurrency|/accounts/{account}/portfolio/currencies/{currency}/|Get a specific cryptocurrency from portfolio currencies|
+|CryptoCurrencies|/currencies/|Get all cryptocurrencies|
+|CryptoCurrency|/currencies/{currency}/|Get a specific cryptocurrency|
 
 
 :pencil2: *Draw here your state machine diagram*
