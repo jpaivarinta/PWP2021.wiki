@@ -117,7 +117,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:------------------- |:------------|:--------------------|
-|UserAccounts|accounts|Get all existing user accounts|
+|Accounts|accounts|Get all existing user accounts|
 |Account|/accounts/{account}/|Get a specific user account|
 |Portfolio|/accounts/{account}/portfolio/|Get user account’s portfolio|
 |PortfolioCurrencies|/accounts/{account}/portfolio/currencies/|Get cryptocurrencies from specific portfolio|
@@ -168,7 +168,7 @@ How the resources are exposed to the uniform interface in CryptoMonitoring API:
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:-------:|
-|UserAccounts|Get a list of all accounts|-|-|Add a new account to accounts list|-| 
+|Accounts|Get a list of all accounts|-|-|Add a new account to accounts list|-| 
 |Account|Get a specific user account|Edit account information|-|-|Delete account|  
 |Portfolio|Get portfolio of a specific user|-|-|Add a collection of currencies to portfolio|Delete account’s portfolio|  
 |PortfolioCurrencies|Get a list of currencies in a specific portfolio|-|-|Add a currency to collection|-| 
