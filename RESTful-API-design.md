@@ -322,5 +322,5 @@ Our API doesn’t need information from earlier HTTP requests. Each request is d
 |:------: |:----------:|:----------------:|
 |||| 
 |||| 
-|Apiary documentation, wiki|Joona Päivärinta|13| 
+|Apiary documentation, wiki|Joona Päivärinta|13h| 
 
