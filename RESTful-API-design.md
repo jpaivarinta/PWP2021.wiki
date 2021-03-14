@@ -125,8 +125,9 @@ You can get a maximum of 2.5 points after completing this section.
 |CryptoCurrencies|/currencies/|Get all cryptocurrencies|
 |CryptoCurrency|/currencies/{currency}/|Get a specific cryptocurrency|
 
+#### Application state diagram:
 
-:pencil2: *Draw here your state machine diagram*
+![image](https://user-images.githubusercontent.com/22539258/111083785-d6d5a600-8517-11eb-9c5a-85f20fecc96f.png)
 
 
 
