@@ -120,8 +120,8 @@ You can get a maximum of 2.5 points after completing this section.
 |Accounts|accounts|Get all existing user accounts|
 |Account|/accounts/{account}/|Get a specific user account|
 |Portfolio|/accounts/{account}/portfolio/|Get user account’s portfolio|
-|PortfolioCurrencies|/accounts/{account}/portfolio/currencies/|Get cryptocurrencies from specific portfolio|
-|PortfolioCurrency|/accounts/{account}/portfolio/currencies/{currency}/|Get a specific cryptocurrency from portfolio currencies|
+|PortfolioCurrencies|/accounts/{account}/portfolio/pcurrencies/|Get cryptocurrencies from specific portfolio|
+|PortfolioCurrency|/accounts/{account}/portfolio/pcurrencies/{pcurrency}/|Get a specific cryptocurrency from portfolio currencies|
 |CryptoCurrencies|/currencies/|Get all cryptocurrencies|
 |CryptoCurrency|/currencies/{currency}/|Get a specific cryptocurrency|
 
@@ -264,6 +264,8 @@ Link to API documentation in Apiary: https://cryptomonitoringapi.docs.apiary.io/
 <bloquote>
 Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
 
+Explain briefly how your API meets REST principles. Focus specially in the four principles: Addressability, Uniform interface, Connectedness, Statelessness
+
 </bloquote>
 
 </details>
@@ -297,10 +299,22 @@ You can get a maximum of 8.0 points in this section:
 
 ---
 
+**Addressability** 
+
+In our API each resource has the URI of its own, which are presented in the table above.
 
 
-:pencil2: *Write here your text*
+**Uniform interface**
 
+We are using GET, PUT, POST and DELETE HTTP methods to retrieve resources, and to make changes to them.
+
+**Connectedness**
+
+API uses (Mason) hypermedia controls for connecting resources.
+
+**Statelessness**
+
+Our API doesn’t need information from earlier HTTP requests. Each request is done on isolation and doesn’t require additional information from client.
 
 
 ## Resources allocation
@@ -308,5 +322,5 @@ You can get a maximum of 8.0 points in this section:
 |:------: |:----------:|:----------------:|
 |||| 
 |||| 
-|||| 
-|||| 
+|Apiary documentation, wiki|Joona Päivärinta|13| 
+
