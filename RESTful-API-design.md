@@ -321,6 +321,6 @@ Our API doesn’t need information from earlier HTTP requests. Each request is d
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Apiary documentation, wiki|Sami Varanka|9h 12min| 
-|||| 
+|Apiary documentation, wiki|Jonne Taipale|9h| 
 |Apiary documentation, wiki|Joona Päivärinta|13h| 
 
