@@ -323,5 +323,5 @@ Our API doesn’t need information from earlier HTTP requests. Each request is d
 |:------: |:----------:|:----------------:|
 |Apiary documentation, wiki|Sami Varanka|10h 48min| 
 |Apiary documentation, wiki|Jonne Taipale|9h| 
-|Apiary documentation, wiki|Joona Päivärinta|13h| 
+|Apiary documentation, wiki|Joona Päivärinta|14h| 
 
