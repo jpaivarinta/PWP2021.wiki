@@ -171,7 +171,7 @@ How the resources are exposed to the uniform interface in CryptoMonitoring API:
 |:------: |:------:|:-----:|:-------:|:------:|:-------:|
 |Accounts|Get a list of all accounts|-|-|Add a new account to accounts list|-| 
 |Account|Get a specific user account|Edit account information|-|-|Delete account|  
-|Portfolio|Get portfolio of a specific user|-|-|Add a collection of currencies to portfolio|Delete account’s portfolio|  
+|Portfolio|Get portfolio of a specific user|-|-|-|-|  
 |PortfolioCurrencies|Get a list of currencies in a specific portfolio|-|-|Add a currency to collection|-| 
 |PortfolioCurrency|Get a specific currency in a portfolio’s currency collection|Edit currency information (e.g. value, amount)|-|-|Delete currency from portfolio|  
 |CryptoCurrencies|Get a collection of currencies|-|-|-|-|  
