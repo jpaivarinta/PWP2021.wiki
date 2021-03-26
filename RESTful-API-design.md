@@ -127,7 +127,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 #### Application state diagram:
 
-![image](https://user-images.githubusercontent.com/22539258/111083785-d6d5a600-8517-11eb-9c5a-85f20fecc96f.png)
+![image](https://user-images.githubusercontent.com/22539258/112620213-e4046600-8e30-11eb-9232-7e250856f7d0.png)
 
 
 
