@@ -76,6 +76,15 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+|RESOURCE | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:-------:|:------:|:-------:|
+|AccountCollection|Get a list of all accounts|-|-|Add a new account to accounts list|-| 
+|AccountItem|Get a specific user account|Edit account information|-|-|Delete account|  
+|PortfolioItem|Get portfolio of a specific user|-|-|-|-|  
+|PortfolioCurrencyCollection|Get a list of currencies in a specific portfolio|-|-|Add a currency to collection|-| 
+|PortfolioCurrency|Get a specific currency in a portfolio’s currency collection|Edit currency information (e.g. value, amount)|-|-|Delete currency from portfolio|  
+|CryptoCurrencyCollection|Get a collection of currencies|-|-|-|-|  
+|CryptoCurrencyItem|Get a specific currency|-|-|-|-|
 
 
 ## Resources implementation
