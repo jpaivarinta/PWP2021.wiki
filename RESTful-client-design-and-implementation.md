@@ -124,6 +124,8 @@ Our client application has two versions: GUI and command line based client. Thos
 ## Client design
 ### GUI layout
 
+![image](https://user-images.githubusercontent.com/22539259/117179664-05675300-addc-11eb-85a3-0eb0939bed9f.jpg)
+
 ---
 <details>
 <summary>
