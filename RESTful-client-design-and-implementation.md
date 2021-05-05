@@ -124,8 +124,6 @@ Our client application has two versions: GUI and command line based client. Thos
 ## Client design
 ### GUI layout
 
-![image](https://user-images.githubusercontent.com/22539259/117179664-05675300-addc-11eb-85a3-0eb0939bed9f.jpg)
-
 ---
 <details>
 <summary>
@@ -158,7 +156,8 @@ You can get a maximum of 1.5 points in this section:
 
 ---
 
-:pencil2: *Add your diagrams here*
+:pencil2:
+![image](https://user-images.githubusercontent.com/22539259/117183850-b66fec80-ade0-11eb-99a5-a655f6cc3479.jpg)
 
 ### Screen workflow
 
