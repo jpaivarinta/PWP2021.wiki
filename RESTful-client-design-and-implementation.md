@@ -114,7 +114,10 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+Our client application has two versions: GUI and command line based client. Those both versions have the same kind of functionality. This crypto monitor client application provides its user an easy way to follow the values of the cryptocurrencies in their portfolio. When the user starts the client application, they choose whether they want to create a new account or log on to an existing one. After the user is logged in, they can inspect the values of different cryptocurrencies in their portfolio. They can also update the amounts of various currencies they have, or delete and add new cryptocurrencies in their portfolio. The user can also edit their account’s personal information, such as account name or password. The client application uses every resource from the cryptomonitor API, except the feature for listing all accounts known by the API. 
+
+![image](https://user-images.githubusercontent.com/22539258/117179234-9558cd00-addb-11eb-8afe-6dd264df08b6.png)
 
 
 
