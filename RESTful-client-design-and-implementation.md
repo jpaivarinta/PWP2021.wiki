@@ -273,23 +273,10 @@ Draw the screen workflow of your client (which are the possible screens that you
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
 
 ### CLI-client:
-![image](https://user-images.githubusercontent.com/22539258/117188268-8e36bc80-ade5-11eb-9848-07f47360e62a.png)
 
-![image](https://user-images.githubusercontent.com/22539258/117188384-af97a880-ade5-11eb-843a-1b6265a522e5.png)
+![image](https://user-images.githubusercontent.com/22539258/117189341-c4c10700-ade6-11eb-97b2-e18fc76528ce.png)
 
-![image](https://user-images.githubusercontent.com/22539258/117188293-92fb7080-ade5-11eb-91de-f8111c66d1e2.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188330-9ee73280-ade5-11eb-8931-92ec8f493993.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188345-a27ab980-ade5-11eb-9b86-e96843809718.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188355-a60e4080-ade5-11eb-9efb-268bcb6d25eb.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188373-ab6b8b00-ade5-11eb-9c4a-862d6831d263.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188402-b3c3c600-ade5-11eb-974d-4da3878e6e0c.png)
-
-![image](https://user-images.githubusercontent.com/22539258/117188421-b8887a00-ade5-11eb-918a-b3b108dba1a2.png)
+![image](https://user-images.githubusercontent.com/22539258/117189554-03ef5800-ade7-11eb-891e-0243cfd77146.png)
 
 ![image](https://user-images.githubusercontent.com/22539258/117188435-bc1c0100-ade5-11eb-8172-0993701d12ec.png)
 
@@ -297,14 +284,29 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ![image](https://user-images.githubusercontent.com/22539258/117188463-c2aa7880-ade5-11eb-856c-2fb971e08205.png)
 
+![image](https://user-images.githubusercontent.com/22539258/117188268-8e36bc80-ade5-11eb-9848-07f47360e62a.png)
+
+![image](https://user-images.githubusercontent.com/22539258/117188355-a60e4080-ade5-11eb-9efb-268bcb6d25eb.png)
+
+![image](https://user-images.githubusercontent.com/22539258/117188330-9ee73280-ade5-11eb-8931-92ec8f493993.png)
+
 ![image](https://user-images.githubusercontent.com/22539258/117188478-c5a56900-ade5-11eb-8b1a-74e0d4cdcc90.png)
 
+![image](https://user-images.githubusercontent.com/22539258/117188345-a27ab980-ade5-11eb-9b86-e96843809718.png)
+
+![image](https://user-images.githubusercontent.com/22539258/117188384-af97a880-ade5-11eb-843a-1b6265a522e5.png)
+
+![image](https://user-images.githubusercontent.com/22539258/117188293-92fb7080-ade5-11eb-91de-f8111c66d1e2.png)
+
+![image](https://user-images.githubusercontent.com/22539258/117188402-b3c3c600-ade5-11eb-974d-4da3878e6e0c.png)
+
+### GUI-client:
+
+TODO: SAMI lisää kuvia tänne
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Sami Varanka|| 
+||Jonne Taipale|| 
+|Client designing, CLI-client implementation, report writing|Joona Päivärinta|24,5| 
