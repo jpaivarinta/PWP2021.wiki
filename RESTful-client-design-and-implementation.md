@@ -309,4 +309,4 @@ TODO: SAMI lisää kuvia tänne
 |:------: |:----------:|:----------------:|
 ||Sami Varanka|| 
 ||Jonne Taipale|| 
-|Client designing, CLI-client implementation, report writing|Joona Päivärinta|24,5| 
+|Client designing, CLI-client implementation, report writing|Joona Päivärinta|24h 30m| 
