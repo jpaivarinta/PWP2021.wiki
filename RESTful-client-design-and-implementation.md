@@ -314,6 +314,6 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Sami Varanka|| 
+|Client designing, GUI-client implementation, report writing|Sami Varanka|32h 48min| 
 ||Jonne Taipale|| 
 |Client designing, CLI-client implementation, report writing|Joona Päivärinta|24h 30m| 
