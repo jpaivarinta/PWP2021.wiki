@@ -215,8 +215,7 @@ Also this was one of the most laborious 5 ECTS course during our University stud
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Reflection writing|Sami Varanka|1h| 
+|Reflection writing|Jonne Taipale|1h| 
+|Reflection writing|Joona Päivärinta|1h| 
+
