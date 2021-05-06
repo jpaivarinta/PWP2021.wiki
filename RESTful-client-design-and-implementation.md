@@ -315,5 +315,5 @@ Draw the screen workflow of your client (which are the possible screens that you
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client designing, GUI-client implementation, report writing|Sami Varanka|32h 48min| 
-||Jonne Taipale|| 
-|Client designing, CLI-client implementation, report writing|Joona Päivärinta|24h 30m| 
+|Client designing, CLI-client implementation & API fixes, report writing|Jonne Taipale|25h| 
+|Client designing, CLI-client implementation & API fixes, report writing|Joona Päivärinta|24h 30m| 
