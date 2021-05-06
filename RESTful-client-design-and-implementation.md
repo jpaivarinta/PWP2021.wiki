@@ -303,8 +303,13 @@ Draw the screen workflow of your client (which are the possible screens that you
 ![image](https://user-images.githubusercontent.com/22539258/117188402-b3c3c600-ade5-11eb-974d-4da3878e6e0c.png)
 
 ### GUI-client:
+![image](https://user-images.githubusercontent.com/4496277/117340146-41b4b500-aea9-11eb-84e7-843e883be650.PNG)
+![image](https://user-images.githubusercontent.com/4496277/117340143-41b4b500-aea9-11eb-9e21-7cd9d544f290.PNG)
+![image](https://user-images.githubusercontent.com/4496277/117340141-41b4b500-aea9-11eb-8a5c-3ffe29969c24.PNG)
+![image](https://user-images.githubusercontent.com/4496277/117340139-411c1e80-aea9-11eb-85f6-03f33eac0429.PNG)
+![image](https://user-images.githubusercontent.com/4496277/117340137-411c1e80-aea9-11eb-9f84-b30cf95a7b92.PNG)
+![image](https://user-images.githubusercontent.com/4496277/117340133-3feaf180-aea9-11eb-9c90-1fcdf0c46f75.PNG)
 
-TODO: SAMI lisää kuvia tänne
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
