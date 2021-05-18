@@ -316,4 +316,4 @@ Draw the screen workflow of your client (which are the possible screens that you
 |:------: |:----------:|:----------------:|
 |Client designing, GUI-client implementation, report writing|Sami Varanka|32h 48min| 
 |Client designing, CLI-client implementation & API fixes, report writing|Jonne Taipale|25h| 
-|Client designing, CLI-client implementation & API fixes, report writing|Joona Päivärinta|25h| 
+|Client designing, CLI-client implementation & API fixes, report writing|Joona Päivärinta|26h| 
